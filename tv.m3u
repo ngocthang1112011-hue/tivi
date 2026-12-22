@@ -40,3 +40,6 @@ https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
 https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="vov3" tvg-logo="https://i.imgur.com/O0jiqYa.png" group-title="ĐỌC TRUYỆN & RADIO" radio="true",VOV3 - Âm Nhạc
 https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8
+#EXTINF:-1 group-title="ĐỌC TRUYỆN & RADIO" radio="true", Tên Bộ Truyện - Tập 1
+https://duong-dan-truc-tiep-toi-file-truyen.mp3
+
